@@ -1406,6 +1406,49 @@ p:last-child {
   line-height: 1.55;
 }
 
+.diy-supplies-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.15rem;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 18px;
+  padding: 1rem 1.35rem;
+  box-shadow: 5px 5px 0 #FFE693;
+  margin-bottom: 2rem;
+}
+
+.diy-supplies-label {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--cobalt);
+  white-space: nowrap;
+}
+
+.diy-supplies-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.diy-supplies-chips li {
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
 .diy-split {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
