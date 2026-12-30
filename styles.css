@@ -522,12 +522,17 @@ p:last-child {
    ============================================ */
 .section {
   padding: 4.5rem 0;
+  border-bottom: 1.5px solid var(--line);
 }
 
 .section-butter {
   background: var(--cream-deep);
   border-top: 1.5px solid var(--line);
   border-bottom: 1.5px solid var(--line);
+}
+
+.section + .section-butter {
+  border-top: none;
 }
 
 .section-cobalt {
@@ -1212,12 +1217,12 @@ p:last-child {
   top: 16px;
   left: 16px;
   z-index: 2;
-  padding: 0.26rem 0.62rem;
+  padding: 0.28rem 0.66rem;
   border-radius: 999px;
   background: var(--cobalt);
   color: #FFFDF7;
   border: 1.5px solid var(--butter);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1234,7 +1239,7 @@ p:last-child {
 
 .collection-body h3 {
   font-family: var(--font-display);
-  font-size: 1.12rem;
+  font-size: 1.18rem;
   font-weight: 700;
   color: var(--ink);
   line-height: 1.24;
@@ -1242,7 +1247,7 @@ p:last-child {
 }
 
 .collection-body p {
-  font-size: 0.9rem;
+  font-size: 0.98rem;
   line-height: 1.5;
   color: var(--ink-soft);
   margin-bottom: 1.05rem;
@@ -1342,12 +1347,12 @@ p:last-child {
   top: 15px;
   left: 15px;
   z-index: 2;
-  padding: 0.24rem 0.6rem;
+  padding: 0.28rem 0.66rem;
   border-radius: 999px;
   background: var(--cobalt);
   color: #FFFDF7;
   border: 1.5px solid var(--butter);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1356,12 +1361,12 @@ p:last-child {
 }
 
 .explore-body {
-  padding: 0.95rem 1.05rem 1.1rem;
+  padding: 1rem 1.1rem 1.15rem;
 }
 
 .explore-body h3 {
   font-family: var(--font-display);
-  font-size: 1.08rem;
+  font-size: 1.2rem;
   font-weight: 700;
   color: var(--cobalt);
   line-height: 1.24;
@@ -1369,7 +1374,7 @@ p:last-child {
 }
 
 .explore-body p {
-  font-size: 0.88rem;
+  font-size: 1rem;
   line-height: 1.52;
   color: var(--ink-soft);
   margin: 0;
@@ -1788,8 +1793,14 @@ p:last-child {
   padding: 1.35rem 1.4rem 1.45rem;
 }
 
+.step-body h3 {
+  font-size: 1.24rem;
+  margin-bottom: 0.4rem;
+}
+
 .step-body p {
-  font-size: 0.93rem;
+  font-size: 1rem;
+  line-height: 1.55;
 }
 
 /* ============================================
