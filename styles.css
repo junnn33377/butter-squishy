@@ -1548,6 +1548,7 @@ p:last-child {
   flex: 1;
   min-height: 320px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 14px;
   border: 1px solid #E8DCC0;
 }
