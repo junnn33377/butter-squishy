@@ -1282,12 +1282,27 @@ p:last-child {
 }
 
 /* ============================================
-   Squeeze, Squish & Explore (2x2 Feature Cards)
+   Squeeze, Squish & Explore (4-Col Single View)
    ============================================ */
+#explore-features {
+  padding-top: 3.4rem;
+  padding-bottom: 3.6rem;
+}
+
+.explore-head {
+  margin-bottom: 2rem;
+}
+
+.explore-head h2 {
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .explore-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.6rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
 }
 
 .explore-card {
@@ -1296,71 +1311,77 @@ p:last-child {
   height: 100%;
   background: #FFFDF7;
   border: 1.5px solid var(--cobalt);
-  border-radius: 22px;
+  border-radius: 18px;
   overflow: hidden;
-  box-shadow: 7px 7px 0 #FFE693;
+  box-shadow: 5px 5px 0 #FFE693;
   transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
 .explore-card:hover {
   transform: translateY(-3px);
-  box-shadow: 9px 10px 0 #FFE693;
+  box-shadow: 7px 8px 0 #FFE693;
 }
 
 .explore-media {
   position: relative;
-  padding: 10px 10px 0;
+  padding: 7px 7px 0;
   background: #FFFDF7;
 }
 
 .explore-media img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid #E8DCC0;
 }
 
 .explore-badge {
   position: absolute;
-  top: 20px;
-  left: 20px;
+  top: 15px;
+  left: 15px;
   z-index: 2;
-  padding: 0.3rem 0.72rem;
+  padding: 0.24rem 0.6rem;
   border-radius: 999px;
   background: var(--cobalt);
   color: #FFFDF7;
   border: 1.5px solid var(--butter);
-  font-size: 0.72rem;
+  font-size: 0.66rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   line-height: 1.1;
   box-shadow: 0 2px 6px rgba(21, 58, 138, 0.25);
 }
 
 .explore-body {
-  padding: 1.25rem 1.35rem 1.45rem;
+  padding: 0.95rem 1.05rem 1.1rem;
 }
 
 .explore-body h3 {
   font-family: var(--font-display);
-  font-size: 1.3rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--cobalt);
-  line-height: 1.22;
-  margin-bottom: 0.5rem;
+  line-height: 1.24;
+  margin-bottom: 0.45rem;
 }
 
 .explore-body p {
-  font-size: 0.96rem;
-  line-height: 1.58;
+  font-size: 0.88rem;
+  line-height: 1.52;
   color: var(--ink-soft);
   margin: 0;
 }
 
-@media (max-width: 780px) {
+@media (max-width: 1040px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
   .explore-grid {
     grid-template-columns: 1fr;
   }
