@@ -1399,6 +1399,137 @@ p:last-child {
 }
 
 /* ============================================
+   Why Choose Us Split Showcase (#why-choose)
+   ============================================ */
+.why-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 2.2rem;
+  align-items: stretch;
+}
+
+.why-photo-card {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 22px;
+  box-shadow: 7px 7px 0 #FFE693;
+  overflow: hidden;
+}
+
+.why-photo-card img {
+  display: block;
+  width: 100%;
+  flex: 1;
+  min-height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid #E8DCC0;
+}
+
+.why-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  padding: 0.9rem 0.5rem 0.25rem;
+  text-align: center;
+}
+
+.why-stats-bar strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--cobalt);
+  line-height: 1.15;
+}
+
+.why-stats-bar span {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.why-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.why-content h2 {
+  margin-bottom: 0.65rem;
+}
+
+.why-lead {
+  font-size: 1.06rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0 0 1.35rem;
+}
+
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.why-card {
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 16px;
+  padding: 1.1rem 1.15rem 1.15rem;
+  box-shadow: 4px 4px 0 #FFE693;
+}
+
+.why-card-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--butter);
+  color: var(--cobalt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.65rem;
+}
+
+.why-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.14rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.35rem;
+  line-height: 1.22;
+}
+
+.why-card p {
+  font-size: 0.96rem;
+  line-height: 1.48;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-photo-card img {
+    min-height: 260px;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 560px) {
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
    DIY Butter Squishy Guide (#diy-guide)
    ============================================ */
 #diy-guide .section-head p {
