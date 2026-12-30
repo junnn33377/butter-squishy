@@ -29,11 +29,11 @@ for i in 1 2 3 4 5; do
 done
 
 # Overlay official logo gently on Scene 1 and Scene 5
-ffmpeg -y -i "$TMP/s1.mp4" -i "$LOGO" \
+ffmpeg -y -i "$TMP/s1.mp4" -loop 1 -i "$LOGO" \
   -filter_complex "[1:v]scale=320:-1,format=rgba,fade=t=in:st=0.6:d=0.6:alpha=1,fade=t=out:st=4.0:d=0.6:alpha=1[lg];[0:v][lg]overlay=x=70:y=60:shortest=1" \
   -c:v libx264 -preset fast -crf 18 "$TMP/s1_logo.mp4"
 
-ffmpeg -y -i "$TMP/s5.mp4" -i "$LOGO" \
+ffmpeg -y -i "$TMP/s5.mp4" -loop 1 -i "$LOGO" \
   -filter_complex "[1:v]scale=480:-1,format=rgba,fade=t=in:st=0.5:d=0.6:alpha=1[lg];[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=#FAF6EB@0.32:t=fill:enable='gte(t,0.4)'[bg];[bg][lg]overlay=x=(W-w)/2:y=(H-h)/2-45:shortest=1,drawtext=text='butter-squishy.net':fontcolor=#153A8A:fontsize=52:x=(w-text_w)/2:y=(h/2)+110:enable='gte(t,0.8)'" \
   -c:v libx264 -preset fast -crf 18 "$TMP/s5_logo.mp4"
 
