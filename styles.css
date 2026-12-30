@@ -1073,10 +1073,22 @@ p:last-child {
 }
 
 /* Hands-On Video Grid */
+.section-h3-display {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0 auto 0.65rem;
+  text-wrap: balance;
+}
+
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 .video-card {
@@ -1091,7 +1103,7 @@ p:last-child {
 
 .video-frame {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 9 / 14;
   background: #171412;
   overflow: hidden;
 }
@@ -1149,21 +1161,25 @@ p:last-child {
   padding: 1rem 1.05rem 1.15rem;
 }
 
-.video-body h3 {
-  font-size: 1.08rem;
-  margin-bottom: 0.35rem;
+.video-body h3,
+.video-body h4 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.35rem;
 }
 
 .video-body p {
-  font-size: 0.9rem;
-  line-height: 1.48;
-  color: var(--ink-muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
   margin-bottom: 0.85rem;
   flex: 1;
 }
 
 .video-ext {
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--cobalt);
   text-decoration: underline;
