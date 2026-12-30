@@ -1166,90 +1166,132 @@ p:last-child {
 }
 
 /* ============================================
-   Shop by Collection Grid (4x2 Internal Links)
+   Shop by Collection Grid (4x2 E-Com Tiles)
    ============================================ */
 .collection-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1.35rem;
+  gap: 1.4rem;
 }
 
 .collection-card {
   display: flex;
   flex-direction: column;
   height: 100%;
-  background: #FFFDF7;
-  border: 1.5px solid var(--cobalt);
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 6px 6px 0 #FFE693;
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  text-decoration: none;
+  color: inherit;
+  background: transparent;
+  transition: transform 0.18s ease;
 }
 
 .collection-card:hover {
   transform: translateY(-3px);
-  box-shadow: 8px 9px 0 #FFE693;
 }
 
 .collection-media {
-  padding: 8px 8px 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1.5px solid #E5DAC0;
   background: #FFFDF7;
+  box-shadow: 0 4px 16px rgba(23, 20, 18, 0.04);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.collection-card:hover .collection-media {
+  border-color: var(--cobalt);
+  box-shadow: 0 10px 26px rgba(21, 58, 138, 0.12);
 }
 
 .collection-media img {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 13px;
-  border: 1px solid #E8DCC0;
-  background: var(--white);
+  transition: transform 0.32s ease;
 }
 
-.collection-media img.is-contain {
-  object-fit: contain;
-  padding: 4px;
+.collection-card:hover .collection-media img {
+  transform: scale(1.045);
+}
+
+.collection-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 0.28rem 0.62rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.94);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(21, 58, 138, 0.22);
+  color: var(--cobalt);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.1;
 }
 
 .collection-body {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 1.15rem 1.15rem 1.25rem;
+  padding: 0.9rem 0.15rem 0.2rem;
 }
 
 .collection-body h3 {
   font-family: var(--font-display);
-  font-size: 1.16rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--ink);
-  line-height: 1.22;
-  margin-bottom: 0.55rem;
+  line-height: 1.24;
+  margin-bottom: 0.35rem;
+  transition: color 0.16s ease;
+}
+
+.collection-card:hover .collection-body h3 {
+  color: var(--cobalt);
 }
 
 .collection-body p {
-  font-size: 0.92rem;
-  line-height: 1.52;
+  font-size: 0.88rem;
+  line-height: 1.48;
   color: var(--ink-soft);
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.65rem;
   flex: 1;
 }
 
-.collection-btn {
-  width: 100%;
-  padding: 0.76rem 1rem;
-  font-size: 0.88rem;
+.collection-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--cobalt);
   margin-top: auto;
+}
+
+.collection-link span {
+  display: inline-block;
+  transition: transform 0.18s ease;
+}
+
+.collection-card:hover .collection-link span {
+  transform: translateX(4px);
 }
 
 @media (max-width: 1040px) {
   .collection-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
   }
 }
 
 @media (max-width: 600px) {
   .collection-grid {
     grid-template-columns: 1fr;
+    gap: 1.35rem;
   }
 }
 
