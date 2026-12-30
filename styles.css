@@ -1401,13 +1401,26 @@ p:last-child {
 
 .size-table-wrap thead th {
   font-size: 1rem;
-  padding: 1rem 1.3rem;
+  padding: 1rem 1.35rem;
+  white-space: nowrap;
 }
 
 .size-table-wrap tbody th,
 .size-table-wrap tbody td {
-  padding: 0.98rem 1.3rem;
-  line-height: 1.45;
+  padding: 0.92rem 1.35rem;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.size-table-wrap .col-size {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.size-table-wrap .col-price {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 .size-table-wrap .size-price {
@@ -1418,9 +1431,16 @@ p:last-child {
 
 .size-table-wrap .size-price.is-live {
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 800;
   color: var(--green);
+}
+
+@media (max-width: 760px) {
+  .size-table-wrap tbody th,
+  .size-table-wrap tbody td {
+    white-space: normal;
+  }
 }
 
 .video-note {
