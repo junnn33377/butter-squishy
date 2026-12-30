@@ -1392,6 +1392,37 @@ p:last-child {
   }
 }
 
+/* ============================================
+   Size & Price Guide Table
+   ============================================ */
+.size-table-wrap table {
+  font-size: 1rem;
+}
+
+.size-table-wrap thead th {
+  font-size: 1rem;
+  padding: 1rem 1.3rem;
+}
+
+.size-table-wrap tbody th,
+.size-table-wrap tbody td {
+  padding: 0.98rem 1.3rem;
+  line-height: 1.45;
+}
+
+.size-table-wrap .size-price {
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.size-table-wrap .size-price.is-live {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--green);
+}
+
 .video-note {
   max-width: 720px;
   margin: 1.6rem auto 0;
