@@ -1399,6 +1399,129 @@ p:last-child {
 }
 
 /* ============================================
+   Where to Buy Butter Squishy (#where-to-buy)
+   ============================================ */
+.buy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.3rem;
+}
+
+.buy-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  background: #FFFDF7;
+  border: 1.5px solid var(--line);
+  border-radius: 20px;
+  padding: 1.35rem 1.25rem 1.4rem;
+  box-shadow: 5px 5px 0 rgba(23, 20, 18, 0.06);
+}
+
+.buy-card.is-recommended {
+  border: 2px solid var(--cobalt);
+  box-shadow: 7px 7px 0 var(--butter);
+  background: #FFFFFF;
+}
+
+.buy-badge {
+  display: inline-block;
+  padding: 0.26rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.1;
+  background: var(--cream);
+  color: var(--ink-muted);
+  border: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+
+.buy-badge.is-rec {
+  background: var(--cobalt);
+  color: var(--butter);
+  border-color: var(--cobalt);
+}
+
+.buy-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 68px;
+  padding: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.buy-logo-wrap img {
+  max-width: 160px;
+  max-height: 48px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.buy-logo-wrap img.is-target {
+  max-height: 52px;
+}
+
+.buy-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.45rem;
+  line-height: 1.22;
+}
+
+.buy-card p {
+  font-size: 0.96rem;
+  line-height: 1.48;
+  color: var(--ink-soft);
+  margin: 0 0 1.2rem;
+  flex: 1;
+}
+
+.buy-btn {
+  width: 100%;
+  padding: 0.78rem 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+  white-space: nowrap;
+}
+
+.buy-soon-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.76rem 1rem;
+  border-radius: var(--pill);
+  border: 1.5px dashed var(--line-strong);
+  background: var(--cream);
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: auto;
+}
+
+@media (max-width: 980px) {
+  .buy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .buy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
    Why Choose Us Split Showcase (#why-choose)
    ============================================ */
 .why-grid {
