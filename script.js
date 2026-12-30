@@ -182,12 +182,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const remaining = FREE_SHIP_THRESHOLD - selectedPack.price;
       shipMsg.textContent =
         remaining <= 0.05
-          ? 'You unlocked FREE tracked US shipping!'
+          ? 'Free tracked US shipping included!'
           : `Add $${remaining.toFixed(2)} for free US shipping ($${FLAT_SHIP.toFixed(2)} flat under $${FREE_SHIP_THRESHOLD})`;
     }
 
     if (addBtn) {
-      addBtn.textContent = `Add to Cart — $${selectedPack.price.toFixed(2)}`;
+      addBtn.textContent = `Add to Cart ($${selectedPack.price.toFixed(2)})`;
     }
   };
 
@@ -261,7 +261,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (cartShipMsg) {
       if (subtotal >= FREE_SHIP_THRESHOLD) {
-        cartShipMsg.textContent = 'FREE tracked US shipping unlocked!';
+        cartShipMsg.textContent = 'Free tracked US shipping included!';
       } else {
         cartShipMsg.textContent = `Add $${(FREE_SHIP_THRESHOLD - subtotal).toFixed(2)} more for free US shipping`;
       }
