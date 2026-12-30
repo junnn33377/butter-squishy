@@ -1401,43 +1401,124 @@ p:last-child {
 /* ============================================
    DIY Butter Squishy Guide (#diy-guide)
    ============================================ */
-.diy-supply-card {
+#diy-guide .section-head p {
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.diy-infographic {
   background: #FFFDF7;
-  border: 1.5px solid var(--cobalt);
-  border-radius: 20px;
-  padding: 1.65rem 1.85rem;
-  box-shadow: 6px 6px 0 #FFE693;
-  margin-bottom: 1.85rem;
+  border: 2px solid var(--cobalt);
+  border-radius: 22px;
+  padding: 1.85rem 2rem 2rem;
+  box-shadow: 7px 7px 0 #FFE693;
+  margin-bottom: 2.1rem;
 }
 
-.diy-supply-card h3 {
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 700;
+.diy-info-head {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.diy-info-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--cobalt);
-  margin: 0 0 1rem;
+  background: #FFE99E;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  margin-bottom: 0.55rem;
 }
 
-.diy-supply-list {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.72rem 2rem;
+.diy-info-head h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--ink);
   margin: 0;
-  padding-left: 1.25rem;
-  font-size: 1rem;
-  line-height: 1.5;
+}
+
+.diy-kit-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.diy-kit-col {
+  background: var(--cream);
+  border: 1.5px solid var(--line);
+  border-top: 4px solid var(--cobalt);
+  border-radius: 16px;
+  padding: 1.25rem 1.3rem 1.3rem;
+}
+
+.diy-kit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.diy-kit-num {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--cobalt);
+  line-height: 1;
+}
+
+.diy-kit-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--butter);
+  color: var(--cobalt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.diy-kit-col h4 {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.65rem;
+}
+
+.diy-kit-col ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 1.02rem;
+  line-height: 1.48;
   color: var(--ink-soft);
 }
 
-.diy-supply-list strong {
+.diy-kit-col strong {
   color: var(--ink);
+}
+
+.diy-kit-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--cobalt);
 }
 
 .diy-steps-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.35rem;
-  margin-bottom: 2.2rem;
+  margin-bottom: 2.3rem;
 }
 
 .diy-step-card {
@@ -1446,37 +1527,37 @@ p:last-child {
   background: #FFFDF7;
   border: 1.5px solid var(--cobalt);
   border-radius: 18px;
-  padding: 1.35rem 1.35rem 1.45rem;
+  padding: 1.45rem 1.45rem 1.55rem;
   box-shadow: 5px 5px 0 #FFE693;
 }
 
 .diy-step-badge {
   align-self: flex-start;
-  padding: 0.26rem 0.68rem;
+  padding: 0.3rem 0.78rem;
   border-radius: 999px;
   background: var(--cobalt);
   color: #FFFDF7;
   border: 1.5px solid var(--butter);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   line-height: 1.1;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.9rem;
 }
 
 .diy-step-card h3 {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.32rem;
   font-weight: 700;
   color: var(--ink);
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.55rem;
   line-height: 1.24;
 }
 
 .diy-step-card p {
-  font-size: 1rem;
-  line-height: 1.54;
+  font-size: 1.05rem;
+  line-height: 1.56;
   color: var(--ink-soft);
   margin: 0;
 }
@@ -1494,39 +1575,55 @@ p:last-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
-  padding: 1.2rem 1.4rem;
+  gap: 1.5rem;
+  padding: 1.25rem 1.5rem;
 }
 
 .diy-video-foot h4 {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   font-weight: 700;
   color: var(--ink);
-  margin: 0 0 0.2rem;
+  margin: 0 0 0.25rem;
 }
 
 .diy-video-foot p {
-  font-size: 0.98rem;
+  font-size: 1.02rem;
+  line-height: 1.45;
   color: var(--ink-soft);
   margin: 0;
 }
 
+.diy-video-foot .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 0.85rem 1.45rem;
+  font-size: 0.98rem;
+}
+
 @media (max-width: 980px) {
+  .diy-kit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diy-kit-arrow {
+    transform: rotate(90deg);
+    height: 22px;
+  }
+
   .diy-steps-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 720px) {
-  .diy-supply-list,
   .diy-steps-grid {
     grid-template-columns: 1fr;
   }
 
   .diy-video-foot {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
   }
 
   .diy-video-foot .btn {
