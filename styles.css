@@ -1468,17 +1468,18 @@ p:last-child {
 }
 
 .extras-badge.is-dark {
-  background: var(--cobalt);
-  color: var(--butter);
+  background: #FFE99E;
+  color: var(--cobalt);
+  border: 1.5px solid var(--cobalt);
 }
 
 .extras-icon {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: rgba(255, 201, 60, 0.18);
+  background: var(--butter);
   border: 1.5px solid var(--butter);
-  color: var(--butter);
+  color: var(--cobalt);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1487,6 +1488,10 @@ p:last-child {
 .extras-icon.is-dark {
   background: var(--butter);
   border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+
+.extras-card.is-game .extras-btn {
   color: var(--cobalt);
 }
 
