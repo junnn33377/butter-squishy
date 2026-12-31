@@ -1399,156 +1399,167 @@ p:last-child {
 }
 
 /* ============================================
-   Game & Printable Template CTA Box (#fun-extras)
+   Full-Width Horizontal CTA Banners (#game-cta, #template-cta)
    ============================================ */
-#fun-extras {
-  padding: 3.4rem 0;
+.wide-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 2.35rem 0;
+  border-top: 1.5px solid var(--line);
+  border-bottom: 1.5px solid var(--line);
 }
 
-.extras-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
-}
-
-.extras-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  padding: 1.9rem 2rem 2rem;
-  border-radius: 22px;
-  text-decoration: none;
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
-}
-
-.extras-card:hover {
-  transform: translateY(-4px);
-}
-
-.extras-card.is-game {
+.wide-cta.is-game-banner {
   background: var(--cobalt);
-  border: 2px solid var(--cobalt);
-  box-shadow: 7px 7px 0 var(--butter);
-  color: var(--white);
+  border-top: 3px dashed var(--butter);
+  border-bottom: 3px dashed var(--butter);
 }
 
-.extras-card.is-game:hover {
-  box-shadow: 10px 10px 0 var(--butter);
+.wide-cta.is-game-banner .wide-cta-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 86% 20%, rgba(255, 201, 60, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 14% 85%, rgba(255, 230, 147, 0.12) 0%, transparent 38%),
+    radial-gradient(rgba(255, 255, 255, 0.09) 1.5px, transparent 1.5px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
 }
 
-.extras-card.is-template {
-  background: #FFFDF7;
-  border: 2px solid var(--cobalt);
-  box-shadow: 7px 7px 0 #FFE693;
-  color: var(--ink);
+.wide-cta.is-template-banner {
+  background: var(--cream);
+  border-top: 2px dashed rgba(21, 58, 138, 0.35);
+  border-bottom: 2px dashed rgba(21, 58, 138, 0.35);
 }
 
-.extras-card.is-template:hover {
-  box-shadow: 10px 10px 0 #FFE693;
+.wide-cta.is-template-banner .wide-cta-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 88% 50%, rgba(255, 201, 60, 0.18) 0%, transparent 42%),
+    linear-gradient(to right, rgba(21, 58, 138, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 58, 138, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 28px 28px, 28px 28px;
 }
 
-.extras-top {
+.wide-cta-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.16s ease;
+}
+
+.wide-cta-inner:hover {
+  transform: translateY(-2px);
+}
+
+.wide-cta-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: var(--butter);
+  color: var(--cobalt);
+  border: 2px solid var(--butter-soft);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.15rem;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
-.extras-badge {
+.wide-cta-icon.is-template-icon {
+  background: var(--butter);
+  color: var(--cobalt);
+  border: 2px solid var(--cobalt);
+  box-shadow: 5px 5px 0 #FFE693;
+}
+
+.wide-cta-badge {
   display: inline-block;
-  padding: 0.3rem 0.78rem;
+  padding: 0.24rem 0.7rem;
   border-radius: 999px;
   background: var(--butter);
   color: var(--cobalt);
-  font-size: 0.76rem;
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: 1.1;
+  margin-bottom: 0.4rem;
 }
 
-.extras-badge.is-dark {
+.wide-cta-badge.is-template-badge {
   background: #FFE99E;
   color: var(--cobalt);
   border: 1.5px solid var(--cobalt);
 }
 
-.extras-icon {
-  width: 52px;
-  height: 52px;
-  border-radius: 14px;
-  background: var(--butter);
-  border: 1.5px solid var(--butter);
-  color: var(--cobalt);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.extras-icon.is-dark {
-  background: var(--butter);
-  border-color: var(--cobalt);
-  color: var(--cobalt);
-}
-
-.extras-card.is-game .extras-btn {
-  color: var(--cobalt);
-}
-
-.extras-card h3 {
+.wide-cta-copy h3 {
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  font-size: clamp(1.5rem, 2.5vw, 1.95rem);
   font-weight: 800;
-  line-height: 1.16;
-  margin: 0 0 0.65rem;
+  line-height: 1.14;
+  margin: 0 0 0.3rem;
 }
 
-.extras-card.is-game h3 {
+.is-game-banner .wide-cta-copy h3 {
   color: var(--white);
 }
 
-.extras-card.is-template h3 {
+.is-template-banner .wide-cta-copy h3 {
   color: var(--cobalt);
 }
 
-.extras-card p {
+.wide-cta-copy p {
   font-size: 1.04rem;
-  line-height: 1.52;
-  margin: 0 0 1.45rem;
-  flex: 1;
+  line-height: 1.45;
+  margin: 0;
 }
 
-.extras-card.is-game p {
+.is-game-banner .wide-cta-copy p {
   color: rgba(255, 255, 255, 0.9);
 }
 
-.extras-card.is-template p {
+.is-template-banner .wide-cta-copy p {
   color: var(--ink-soft);
 }
 
-.extras-btn {
-  align-self: flex-start;
-  padding: 0.85rem 1.55rem;
-  font-size: 0.96rem;
+.wide-cta-btn {
+  padding: 0.92rem 1.75rem;
+  font-size: 0.98rem;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.extras-btn span {
+.is-game-banner .wide-cta-btn {
+  color: var(--cobalt);
+}
+
+.wide-cta-btn span {
   display: inline-block;
   transition: transform 0.16s ease;
 }
 
-.extras-card:hover .extras-btn span {
+.wide-cta-inner:hover .wide-cta-btn span {
   transform: translateX(4px);
 }
 
 @media (max-width: 780px) {
-  .extras-grid {
+  .wide-cta-inner {
     grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+    gap: 1rem;
   }
 
-  .extras-btn {
+  .wide-cta-btn {
     width: 100%;
+    max-width: 320px;
   }
 }
 
