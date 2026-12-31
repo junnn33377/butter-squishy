@@ -1399,6 +1399,155 @@ p:last-child {
 }
 
 /* ============================================
+   Game & Printable Template CTA Box (#fun-extras)
+   ============================================ */
+#fun-extras {
+  padding: 3.4rem 0;
+}
+
+.extras-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.extras-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.9rem 2rem 2rem;
+  border-radius: 22px;
+  text-decoration: none;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.extras-card:hover {
+  transform: translateY(-4px);
+}
+
+.extras-card.is-game {
+  background: var(--cobalt);
+  border: 2px solid var(--cobalt);
+  box-shadow: 7px 7px 0 var(--butter);
+  color: var(--white);
+}
+
+.extras-card.is-game:hover {
+  box-shadow: 10px 10px 0 var(--butter);
+}
+
+.extras-card.is-template {
+  background: #FFFDF7;
+  border: 2px solid var(--cobalt);
+  box-shadow: 7px 7px 0 #FFE693;
+  color: var(--ink);
+}
+
+.extras-card.is-template:hover {
+  box-shadow: 10px 10px 0 #FFE693;
+}
+
+.extras-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.15rem;
+}
+
+.extras-badge {
+  display: inline-block;
+  padding: 0.3rem 0.78rem;
+  border-radius: 999px;
+  background: var(--butter);
+  color: var(--cobalt);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.extras-badge.is-dark {
+  background: var(--cobalt);
+  color: var(--butter);
+}
+
+.extras-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 201, 60, 0.18);
+  border: 1.5px solid var(--butter);
+  color: var(--butter);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.extras-icon.is-dark {
+  background: var(--butter);
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+
+.extras-card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.16;
+  margin: 0 0 0.65rem;
+}
+
+.extras-card.is-game h3 {
+  color: var(--white);
+}
+
+.extras-card.is-template h3 {
+  color: var(--cobalt);
+}
+
+.extras-card p {
+  font-size: 1.04rem;
+  line-height: 1.52;
+  margin: 0 0 1.45rem;
+  flex: 1;
+}
+
+.extras-card.is-game p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.extras-card.is-template p {
+  color: var(--ink-soft);
+}
+
+.extras-btn {
+  align-self: flex-start;
+  padding: 0.85rem 1.55rem;
+  font-size: 0.96rem;
+  white-space: nowrap;
+}
+
+.extras-btn span {
+  display: inline-block;
+  transition: transform 0.16s ease;
+}
+
+.extras-card:hover .extras-btn span {
+  transform: translateX(4px);
+}
+
+@media (max-width: 780px) {
+  .extras-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .extras-btn {
+    width: 100%;
+  }
+}
+
+/* ============================================
    The Story Behind Butter Squishy (#brand-story)
    ============================================ */
 #brand-story {
