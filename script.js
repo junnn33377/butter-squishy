@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const FREE_SHIP_THRESHOLD = 35.0;
+  const FREE_SHIP_THRESHOLD = 25.0;
   const FLAT_SHIP = 4.99;
   const CART_KEY = 'butter_squishy_cart_v1';
 
@@ -13,8 +13,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let selectedPack = {
     name: 'Classic 4 oz Single',
-    price: 14.99,
-    unit: '$14.99 / stick',
+    price: 15.99,
+    unit: '$15.99 / stick',
     save: 'Official Price',
   };
 
@@ -202,8 +202,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       selectedPack = {
         name: btn.getAttribute('data-name') || 'Classic 4 oz Single',
-        price: parseFloat(btn.getAttribute('data-price') || '14.99'),
-        unit: btn.getAttribute('data-unit') || '$14.99 / stick',
+        price: parseFloat(btn.getAttribute('data-price') || '15.99'),
+        unit: btn.getAttribute('data-unit') || '$15.99 / stick',
         save: btn.getAttribute('data-save') || 'Official Price',
       };
       renderPack();

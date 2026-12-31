@@ -1,0 +1,719 @@
+/* butter-squishy.net — Flagship Official About Us Page Styles */
+
+.ab-page {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+/* Eyebrow / Back pill (stacked cleanly) */
+.ab-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.ab-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--cobalt);
+  text-decoration: none;
+  padding: 0.36rem 0.9rem 0.36rem 0.72rem;
+  border-radius: var(--pill);
+  border: 1.5px solid var(--cobalt);
+  background: #FFFDF7;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ab-breadcrumb:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--butter-soft);
+}
+
+.ab-kicker {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+}
+
+/* -------------------------------------------
+   Hero — Editorial Brand Showcase
+   ------------------------------------------- */
+.ab-hero {
+  padding: 3.4rem 0 3.6rem;
+  border-bottom: 1.5px solid var(--line);
+  background:
+    radial-gradient(circle at 82% 22%, rgba(255, 201, 60, 0.24), transparent 46%),
+    radial-gradient(circle at 12% 88%, rgba(21, 58, 138, 0.05), transparent 42%),
+    var(--cream);
+}
+
+.ab-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 3.4rem;
+  align-items: center;
+}
+
+.ab-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 5vw, 4.1rem);
+  line-height: 1.03;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+  margin: 0 0 1rem;
+}
+
+.ab-hero-sub {
+  font-size: 1.15rem;
+  line-height: 1.64;
+  color: var(--ink-soft);
+  max-width: 52ch;
+  margin: 0 0 1.65rem;
+}
+
+.ab-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.ab-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1.25rem;
+  padding-top: 1rem;
+  border-top: 1.5px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.ab-hero-meta strong {
+  color: var(--ink);
+}
+
+.ab-meta-sep {
+  width: 1px;
+  height: 14px;
+  background: var(--line-strong);
+  display: inline-block;
+}
+
+.ab-hero-media {
+  position: relative;
+}
+
+.ab-hero-frame {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 2px solid var(--cobalt);
+  background: #FFFDF7;
+  box-shadow: 10px 10px 0 var(--butter);
+}
+
+.ab-hero-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ab-media-badge {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--pill);
+  background: rgba(255, 253, 247, 0.96);
+  border: 1.5px solid var(--cobalt);
+  color: var(--cobalt);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: 0 4px 12px rgba(21, 58, 138, 0.16);
+}
+
+/* -------------------------------------------
+   Press Strip
+   ------------------------------------------- */
+.ab-press {
+  padding: 1.75rem 0;
+  background: #FFFDF7;
+  border-bottom: 1.5px solid var(--line);
+}
+
+.ab-press-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem 2.2rem;
+}
+
+.ab-press-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.ab-press-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem 2.4rem;
+}
+
+.ab-press-logos a {
+  display: inline-flex;
+  align-items: center;
+  opacity: 0.8;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.ab-press-logos a:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.ab-press-logos img {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* -------------------------------------------
+   Brand Metrics Band
+   ------------------------------------------- */
+.ab-stats {
+  padding: 3rem 0;
+  background: var(--cream-soft);
+  border-bottom: 1.5px solid var(--line);
+}
+
+.ab-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.ab-stat {
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 16px;
+  padding: 1.35rem 1.25rem;
+  text-align: center;
+  box-shadow: 5px 5px 0 var(--butter-soft);
+}
+
+.ab-stat-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--cobalt);
+  margin-bottom: 0.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ab-stat-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+/* -------------------------------------------
+   Shared Section Framing
+   ------------------------------------------- */
+.ab-section {
+  padding: 4.2rem 0;
+}
+
+.ab-section.is-alt {
+  background: #FFFDF7;
+  border-top: 1.5px solid var(--line);
+  border-bottom: 1.5px solid var(--line);
+}
+
+.ab-section.is-butter {
+  background: var(--cream-soft);
+  border-top: 1.5px solid var(--line);
+  border-bottom: 1.5px solid var(--line);
+}
+
+.ab-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2.5rem;
+}
+
+.ab-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+  line-height: 1.12;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0.4rem 0 0.7rem;
+}
+
+.ab-head p {
+  font-size: 1.05rem;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* -------------------------------------------
+   Alternating Brand Story Split Blocks
+   ------------------------------------------- */
+.ab-story-stack {
+  display: grid;
+  gap: 3.6rem;
+}
+
+.ab-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3.2rem;
+  align-items: center;
+}
+
+.ab-split.is-reverse .ab-split-media {
+  order: 2;
+}
+
+.ab-split-media {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid var(--cobalt);
+  background: #FFFDF7;
+  box-shadow: 8px 8px 0 var(--butter-soft);
+}
+
+.ab-split-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ab-split-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  line-height: 1.14;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0.35rem 0 0.9rem;
+}
+
+.ab-split-copy p {
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: var(--ink-soft);
+  margin: 0 0 1rem;
+  max-width: 56ch;
+}
+
+.ab-split-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.ab-check-list {
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.ab-check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.96rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.ab-check-dot {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  border-radius: 50%;
+  background: var(--cobalt);
+  color: #FFFDF7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+/* -------------------------------------------
+   3-Column Craftsmanship Pillars
+   ------------------------------------------- */
+.ab-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ab-pillar {
+  display: flex;
+  flex-direction: column;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 var(--butter-soft);
+}
+
+.ab-pillar img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-bottom: 1.5px solid #E5D7B7;
+}
+
+.ab-pillar-body {
+  padding: 1.25rem 1.3rem 1.4rem;
+}
+
+.ab-pillar-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--cobalt);
+  margin: 0 0 0.45rem;
+}
+
+.ab-pillar-body p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* -------------------------------------------
+   2026 Milestone Timeline
+   ------------------------------------------- */
+.ab-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.ab-milestone {
+  background: #FFFDF7;
+  border: 1.5px solid var(--line-strong);
+  border-top: 4px solid var(--cobalt);
+  border-radius: 14px;
+  padding: 1.3rem 1.25rem;
+}
+
+.ab-ms-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--cobalt);
+  background: var(--butter-soft);
+  border: 1.5px solid var(--cobalt);
+  border-radius: 7px;
+  padding: 0.1rem 0.48rem;
+  margin-bottom: 0.7rem;
+}
+
+.ab-milestone h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.4rem;
+}
+
+.ab-milestone p {
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* -------------------------------------------
+   3x2 Collection Preview Mosaic
+   ------------------------------------------- */
+.ab-mosaic {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.ab-tile {
+  display: flex;
+  flex-direction: column;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 5px 5px 0 var(--butter-soft);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ab-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 7px 8px 0 var(--butter);
+}
+
+.ab-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-bottom: 1px solid #E5D7B7;
+}
+
+.ab-tile-cap {
+  padding: 0.95rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ab-tile-cap strong {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  color: var(--ink);
+}
+
+.ab-tile-cap span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cobalt);
+  white-space: nowrap;
+}
+
+/* -------------------------------------------
+   E-E-A-T Trust & Official Policies Hub
+   ------------------------------------------- */
+.ab-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.ab-trust-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 14px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.ab-trust-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 5px 5px 0 var(--butter);
+}
+
+.ab-trust-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--cobalt);
+  margin: 0 0 0.4rem;
+}
+
+.ab-trust-card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0 0 0.85rem;
+  flex: 1;
+}
+
+.ab-trust-link {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--cobalt);
+}
+
+/* -------------------------------------------
+   Final Editorial CTA Banner
+   ------------------------------------------- */
+.ab-cta-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 0;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 2px solid var(--cobalt);
+  background: var(--cobalt);
+  color: #FFFDF7;
+  box-shadow: 10px 10px 0 var(--butter);
+}
+
+.ab-cta-copy {
+  padding: 3rem 2.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ab-cta-kicker {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--butter);
+  margin-bottom: 0.65rem;
+}
+
+.ab-cta-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  line-height: 1.1;
+  font-weight: 700;
+  color: #FFFDF7;
+  margin: 0 0 0.85rem;
+}
+
+.ab-cta-copy p {
+  font-size: 1.02rem;
+  line-height: 1.62;
+  color: rgba(255, 253, 247, 0.88);
+  margin: 0 0 1.6rem;
+  max-width: 44ch;
+}
+
+.ab-cta-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.ab-btn-butter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.82rem 1.55rem;
+  border-radius: var(--pill);
+  background: var(--butter);
+  color: var(--cobalt-dark);
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none;
+  border: 1.5px solid var(--butter);
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.ab-btn-butter:hover {
+  background: var(--butter-bright);
+  transform: translateY(-1px);
+}
+
+.ab-btn-ghost-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.82rem 1.4rem;
+  border-radius: var(--pill);
+  background: transparent;
+  color: #FFFDF7;
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 253, 247, 0.65);
+  transition: background 0.14s ease;
+}
+
+.ab-btn-ghost-light:hover {
+  background: rgba(255, 253, 247, 0.12);
+}
+
+.ab-cta-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+}
+
+/* -------------------------------------------
+   Responsive
+   ------------------------------------------- */
+@media (max-width: 1020px) {
+  .ab-hero-grid,
+  .ab-split,
+  .ab-cta-box {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .ab-split.is-reverse .ab-split-media {
+    order: 0;
+  }
+
+  .ab-stats-grid,
+  .ab-timeline,
+  .ab-trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ab-pillars,
+  .ab-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ab-cta-box {
+    gap: 0;
+  }
+
+  .ab-cta-copy {
+    padding: 2.2rem 1.8rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .ab-hero {
+    padding: 2.4rem 0 2.6rem;
+  }
+
+  .ab-section {
+    padding: 3rem 0;
+  }
+
+  .ab-meta-sep {
+    display: none;
+  }
+
+  .ab-stats-grid,
+  .ab-pillars,
+  .ab-timeline,
+  .ab-mosaic,
+  .ab-trust-grid {
+    grid-template-columns: 1fr;
+  }
+}
