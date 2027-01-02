@@ -2770,6 +2770,7 @@ p:last-child {
   position: absolute;
   top: 0.8rem;
   left: 0.8rem;
+  z-index: 2;
   width: 34px;
   height: 34px;
   border-radius: 50%;
