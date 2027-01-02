@@ -284,10 +284,10 @@ document.addEventListener('DOMContentLoaded', () => {
       .map(
         (item, i) => `
       <div class="cart-item">
-        <img src="${esc(item.img)}" alt="${esc(item.color)} Butter Squishy">
+        <img src="${esc(item.img)}" alt="${esc(item.name)}">
         <div>
           <div class="cart-item-title">${esc(item.name)}</div>
-          <div class="cart-item-color">Color: ${esc(item.color)}</div>
+          <div class="cart-item-color">${item.meta ? esc(item.meta) : `Color: ${esc(item.color)}`}</div>
           <div class="cart-item-controls">
             <div class="qty-box">
               <button type="button" data-action="dec" data-idx="${i}" aria-label="Decrease quantity">&minus;</button>
@@ -341,6 +341,34 @@ document.addEventListener('DOMContentLoaded', () => {
       openCart();
     });
   }
+
+  document.querySelectorAll('.product-add-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const name = btn.getAttribute('data-product-name') || 'Butter Squishy';
+      const price = parseFloat(btn.getAttribute('data-product-price') || '15.99');
+      const img = btn.getAttribute('data-product-img') || 'assets/editorial-marble.jpg';
+      const meta = btn.getAttribute('data-product-meta') || 'Original Edition';
+      const key = `product__${name}`;
+      const existing = cart.find((item) => item.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          key,
+          name,
+          color: meta,
+          meta,
+          price,
+          img,
+          qty: 1,
+        });
+      }
+      if (checkoutMsg) checkoutMsg.hidden = true;
+      saveCart();
+      renderCart();
+      openCart();
+    });
+  });
 
   if (cartFab) cartFab.addEventListener('click', openCart);
   if (cartClose) cartClose.addEventListener('click', closeCart);

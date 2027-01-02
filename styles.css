@@ -1438,11 +1438,6 @@ p:last-child {
   border-radius: 0;
   box-shadow: none;
   text-decoration: none;
-  transition: transform 0.18s ease;
-}
-
-.wide-cta-inner:hover {
-  transform: translateY(-2px);
 }
 
 .wide-cta-icon {
@@ -1491,6 +1486,7 @@ p:last-child {
   border: 1.5px solid var(--cobalt);
 }
 
+.wide-cta-copy h2,
 .wide-cta-copy h3 {
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 3vw, 2.35rem);
@@ -1499,10 +1495,12 @@ p:last-child {
   margin: 0 0 0.45rem;
 }
 
+.is-game-banner .wide-cta-copy h2,
 .is-game-banner .wide-cta-copy h3 {
   color: var(--white);
 }
 
+.is-template-banner .wide-cta-copy h2,
 .is-template-banner .wide-cta-copy h3 {
   color: var(--cobalt);
 }
@@ -1545,7 +1543,7 @@ p:last-child {
   box-shadow: 0 6px 0 #0B2050;
 }
 
-.wide-cta-inner:hover .wide-cta-btn {
+.wide-cta-btn:hover {
   transform: translateY(-2px);
 }
 
@@ -1554,7 +1552,7 @@ p:last-child {
   transition: transform 0.16s ease;
 }
 
-.wide-cta-inner:hover .wide-cta-btn span {
+.wide-cta-btn:hover span {
   transform: translateX(4px);
 }
 
@@ -3459,6 +3457,155 @@ tbody tr.highlight-row th {
   }
 
   .hero-trust-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   Shop Original & Salted Butter Squishies (#original-salted)
+   ============================================ */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.35rem;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #FFFDF7;
+  border: 1.5px solid var(--cobalt);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 #FFE693;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 8px 9px 0 #FFE693;
+}
+
+.product-media {
+  position: relative;
+  padding: 8px 8px 0;
+  background: #FFFDF7;
+}
+
+.product-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 13px;
+  border: 1px solid #E8DCC0;
+  background: var(--white);
+}
+
+.product-price-pill {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  background: var(--butter);
+  color: var(--cobalt);
+  border: 1.5px solid var(--cobalt);
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  box-shadow: 0 2px 6px rgba(21, 58, 138, 0.2);
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.05rem 1.1rem 1.15rem;
+}
+
+.product-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  margin-bottom: 0.4rem;
+}
+
+.product-rating .stars {
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.product-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.24;
+  margin: 0 0 0.6rem;
+}
+
+.product-features-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  margin-bottom: 0.35rem;
+}
+
+.product-features {
+  list-style: none;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.product-features li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.46;
+  color: var(--ink-soft);
+}
+
+.product-features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cobalt);
+}
+
+.product-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.76rem 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+@media (max-width: 1080px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
     grid-template-columns: 1fr;
   }
 }
