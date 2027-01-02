@@ -2410,48 +2410,54 @@ p:last-child {
    Shop Panel Color Picker & Cart Drawer
    ============================================ */
 .shop-color-block {
-  margin-bottom: 1.15rem;
-}
-
-.shop-color-head {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  font-size: 0.88rem;
-  color: var(--ink-muted);
-  margin-bottom: 0.55rem;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.62rem 0.95rem;
+  margin-bottom: 1.05rem;
+  background: var(--cream-soft);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
 }
 
-.shop-color-head strong {
-  color: var(--ink);
-  font-weight: 700;
+.shop-color-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-muted);
 }
 
 .shop-color-row {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.55rem;
+}
+
+.shop-color-row strong {
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
 }
 
 .shop-swatch {
-  width: 30px;
-  height: 30px;
+  width: 22px;
+  height: 22px;
   padding: 0;
   border-radius: 50%;
   border: 2px solid rgba(23, 20, 18, 0.22);
   cursor: pointer;
+  flex-shrink: 0;
   transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
 }
 
 .shop-swatch:hover {
-  transform: scale(1.08);
+  transform: scale(1.06);
   border-color: var(--cobalt);
 }
 
 .shop-swatch.is-active {
-  border: 2.5px solid var(--cobalt);
-  box-shadow: 0 0 0 3px #FFFDF7 inset, 0 0 0 2px var(--butter);
-  transform: scale(1.08);
+  border: 2px solid var(--cobalt);
+  box-shadow: 0 0 0 2px #FFFDF7 inset, 0 0 0 1.5px var(--butter);
 }
 
 .cart-fab {
