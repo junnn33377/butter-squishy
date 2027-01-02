@@ -77,7 +77,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const wash = heroBtn ? heroBtn.getAttribute('data-wash') || '250, 246, 235' : '250, 246, 235';
     const alt = (heroBtn && heroBtn.getAttribute('data-alt')) || `Butter Squishy in ${colorName}`;
 
-    selectedColor = { label: colorName, src, bg, wash, alt };
+    const hasShopColor = Boolean(shopBtn);
+    if (hasShopColor) {
+      selectedColor = { label: colorName, src, bg, wash, alt };
+    }
 
     // Sync hero swatches
     heroSwatches.forEach((b) => {
@@ -87,13 +90,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     if (heroLabel) heroLabel.textContent = colorName;
 
-    // Sync shop swatches
-    shopSwatches.forEach((b) => {
-      const active = b.getAttribute('data-color') === colorName;
-      b.classList.toggle('is-active', active);
-      b.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    if (shopColorLabel) shopColorLabel.textContent = colorName;
+    // Sync shop swatches (only switch shop color/gallery if that swatch exists in #shop)
+    if (hasShopColor) {
+      shopSwatches.forEach((b) => {
+        const active = b.getAttribute('data-color') === colorName;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      if (shopColorLabel) shopColorLabel.textContent = colorName;
+    }
 
     // Update hero photo + hero background
     if (heroSection && bg) {
@@ -110,8 +115,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 65);
     }
 
-    // Update main gallery image cleanly
-    if (mainImg && src) {
+    // Update main gallery image cleanly when color is available in #shop
+    if (hasShopColor && mainImg && src) {
       mainImg.style.opacity = '0.45';
       setTimeout(() => {
         mainImg.src = src;
